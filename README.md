@@ -1,3 +1,5 @@
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT) ![Cloudsmith](https://img.shields.io/badge/OSS%20hosting%20by-cloudsmith-blue?logo=cloudsmith&style=flat-square&link=https%3A%2F%2Fcloudsmith.com)
+
 # UnifyEM
 
 Significant changes have been made, including requiring admin credentials to install on macOS, creating a service account, and syncing during installation. Please refer to the details below.
@@ -315,6 +317,9 @@ Note: The agent requires root/administrator privileges to perform many functions
 ### uem-webui installation
 
 This component has not yet been developed.
+
+## Deb package repository
+Package repository hosting is graciously provided by [Cloudsmith](https://cloudsmith.com).
 
 ## Copyright and license
 
