@@ -1,5 +1,3 @@
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-
 # UnifyEM
 
 Significant changes have been made, including requiring admin credentials to install on macOS, creating a service account, and syncing during installation. Please refer to the details below.
@@ -24,8 +22,11 @@ curl -fsSL https://software.bison9.com/install.sh | sudo bash
 # Update your apt indexes
 sudo apt update
 
-# Install the UnifyEM Manager
-sudo apt install unifyem
+# Install all components
+sudo apt install uem
+
+# Individual components are available as uem-server, uem-cli, and uem-agents (all agents)
+
 ```
 
 ## Overview
