@@ -1,4 +1,4 @@
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT) ![Cloudsmith](https://img.shields.io/badge/OSS%20hosting%20by-cloudsmith-blue?logo=cloudsmith&style=flat-square&link=https%3A%2F%2Fcloudsmith.com)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 # UnifyEM
 
@@ -14,6 +14,19 @@ Compiled binaries for all supported platforms can be found at https://github.com
 The latest version is also available at https://github.com/UnifyEM/UnifyEM/releases/latest/download/uem-latest.tar.gz
 
 Windows and macOS binaries are signed to avoid distribution and installation issues. macOS Tahoe is particularly difficult about unsigned binaries.
+
+## Debian/Ubuntu Repository
+
+```
+# Install the Bison9 APT respository and GPG key
+curl -fsSL https://software.bison9.com/install.sh | sudo bash
+
+# Update your apt indexes
+sudo apt update
+
+# Install the UnifyEM Manager
+sudo apt install unifyem
+```
 
 ## Overview
 Unify Endpoint Management (UnifyEM) is a **free, open-source, self-hosted** software. It is designed to help individuals, small, and medium-sized organizations effectively monitor, manage, and secure their endpoints. By streamlining the oversight and maintenance of devices across a business, UnifyEM supports critical security, compliance, and audit objectives.
@@ -317,9 +330,6 @@ Note: The agent requires root/administrator privileges to perform many functions
 ### uem-webui installation
 
 This component has not yet been developed.
-
-## Deb package repository
-Package repository hosting is graciously provided by [Cloudsmith](https://cloudsmith.com).
 
 ## Copyright and license
 
