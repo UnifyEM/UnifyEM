@@ -62,6 +62,6 @@ package:
     # No versioned duplicate: pinning works via releases/download/<tag>/.
 
 release:
-  tag:   '{version}'
-  title: 'v{tag}'
+  tag:   'v{version}'
+  title: '{tag}'
   notes: 'Linux, macOS and Windows binaries (macOS and Windows are signed)'
