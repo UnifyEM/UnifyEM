@@ -9,7 +9,7 @@ The constants in agent/global/global.go that allow HTTP and disable hash verific
 ## Releases
 Compiled binaries for all supported platforms can be found at https://github.com/UnifyEM/UnifyEM/releases
 
-The latest version is also available at https://github.com/UnifyEM/UnifyEM/releases/latest/download/uem-latest.tar.gz
+The latest version is also available at https://github.com/UnifyEM/UnifyEM/releases/latest/download/uem-latest-bin.tar.gz
 
 Windows and macOS binaries are signed to avoid distribution and installation issues. macOS Tahoe is particularly difficult about unsigned binaries.
 
