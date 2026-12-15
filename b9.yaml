@@ -16,8 +16,6 @@ govulncheck: true
 
 licenses:
   enabled:  true
-  template: license.tmpl
-  ignore:   github.com/UnifyEM/UnifyEM
   out:      OPEN-SOURCE-LICENSES.txt
 
 build:
